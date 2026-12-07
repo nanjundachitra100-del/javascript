@@ -1,26 +1,36 @@
 <!doctype html>
 <html>
 <head>
-    <title>"My website"</title>
+    <title>My website</title>
+
     <style>
-        button{
+        button {
             background-color: #4CAF50;
-            color:white;
-        border:black;
-    }
-    .red-button{
-        background-color:red;
-    }
+            color: white;
+            border: 1px solid black;
+        }
 
-</style>
-
-
+        .red-button {
+            background-color: red;
+        }
+    </style>
 </head>
+
 <body>
-    
-<button title="Click here" class="red-button">
-    Hello
-</button>
-<p>Paragraph text will be given here <button title="Click here">"click here"</button></p>
+
+    <button title="Click here" class="red-button"
+        onclick="alert('Good job');">
+        Hello
+    </button>
+
+    <p>
+        Paragraph text will be given here
+        <button title="Click here">Click here</button>
+    </p>
+
+    <script>
+        alert("Hello");
+    </script>
+
 </body>
 </html>
