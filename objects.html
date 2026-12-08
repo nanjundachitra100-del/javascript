@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Objects</title>
+    </head>
+    <body>
+        <button onclick="console.log(student)">Log Student</button>
+        <script>
+            const student = {
+                name: 'John Doe',
+                age: 20,
+                college: 'REVA',
+                'Date': '11-2008',
+                friends: { //inner object
+                    name: 'Karthik',
+                    age: 20
+                },
+                fun: function (){
+                    console.log('Function inside the object');
+                }
+            };
+            console.log(student.name);
+            console.log(student.age);
+            student.name='Karthik';//changing the name 
+            console.log(student.name);
+            console.log(student['Date']);//use[ ] to access the properties with 
+            //apce or any special charecters .
+            console.log(student.friends.name);//accessing the inner object parameters.
+            student.fun(); //Accessing the function inside the object.
+        </script>
+    </body>
+</html>
