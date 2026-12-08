@@ -14,11 +14,14 @@
 
 <script>
 
-    let score = {
+    /*let score = {
         wins: 0,
         losses: 0,
         ties: 0
-    };
+}; Instead we can use 
+   */ 
+  let score = JSON.parse(localStorage.getItem('score'));
+    
 
     function playGame(playerMove) {
 
@@ -68,6 +71,9 @@
         console.log('Wins: ' + score.wins);
         console.log('Losses: ' + score.losses);
         console.log('Ties: ' + score.ties);
+        localStorage.setItem('score',JSON.stringify(score));
+
+        alert(`wins: ${score.wins} , losses: ${score.losses} , ties: ${score.ties}`);
     }
 
 </script>
